@@ -6,32 +6,28 @@ Flutter tasks from the CIS Flutter Circle training — UI building, navigation a
 
 ## Features
 
-- Training task screens with custom fonts and assets
+- Training task screens, including a doctor screen and layout screen (`lib/Screen_task/`)
 - Bottom navigation with google_nav_bar
-- BLoC state management
+- Cubit/BLoC state management and a local database helper
+- A Dart problem-solving exercise (`lib/problem_solving/`)
 
 ## Tech Stack
 
-- Flutter · Dart · flutter_bloc
+- Flutter · Dart · flutter_bloc · google_nav_bar · hexcolor
 
 ## Getting Started
+
+> Archived learning code: `pubspec.yaml` pins Dart `>=2.18.1 <3.0.0` with era-appropriate dependencies, so a current Flutter SDK will require a dependency/SDK migration before it builds. It was not re-verified on a modern toolchain in the 2026 portfolio pass.
 
 ```bash
 flutter pub get
 flutter run
 ```
 
-Checks:
-
-```bash
-flutter analyze
-flutter test
-```
-
 ## Status
 
-Training tasks (2022).
+Archived training tasks (2022). Kept as a record of early Flutter learning; not actively maintained.
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer

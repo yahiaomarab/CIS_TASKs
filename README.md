@@ -30,4 +30,4 @@ Archived training tasks (2022). Kept as a record of early Flutter learning; not 
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)
